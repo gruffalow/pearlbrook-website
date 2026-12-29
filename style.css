@@ -148,7 +148,7 @@ figcaption { color: var(--soft); font-size: 1rem; margin-top: .75rem; }
 .scene.shimmer { --ground: #0b0f28; --at: 50% 40%; --veil: linear-gradient(90deg, #070a1ad9 12%, transparent 58%), linear-gradient(transparent 48%, #0b0f28 69%); align-items: start; background: var(--ground); }
 .scene.shimmer .bg img { height: 70%; object-position: 50% 80%; }
 .scene.shimmer.flip .bg img { transform: scaleX(-1); }
-.scene.shimmer .wrap { padding-block: clamp(3rem, 6vw, 5.5rem) 0; }
+.scene.shimmer .wrap { position: relative; z-index: 1; padding-block: clamp(3rem, 6vw, 5.5rem) 0; } /* in front of the prism picture, whose clear top edge would take the button's clicks */
 .scene.shimmer .tell { padding-block: 0; }
 .scene.shimmer h2 { font-weight: 400; font-size: clamp(2.5rem, 6.2vw, 5rem); letter-spacing: .06em; font-variant: small-caps; color: var(--accent); }
 .scene.shimmer .btn { background: #1b2340; color: var(--accent); border: 1px solid #c8a25a; border-radius: 999px; box-shadow: 0 0 1.4rem rgb(245 230 179 / .35); }
