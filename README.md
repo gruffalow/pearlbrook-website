@@ -14,6 +14,7 @@ GitHub Pages shows the `website` branch at www.pearlbrookproductions.com. Whatev
 
   Each game's page says which of its pictures were made for the page. `bunny-gate` and `bunny-logo` are the game's own
   title painting and logo. The `friend-*` dinosaurs are cut out of the game's own pictures.
+  Shimmerfall's board, close-up, meadow and falls were taken in the game on 29 December 2026, and its book on 30 November.
   A `-tall` picture is the phone version of the one with the same name: change both together. `card-*` pictures are the
   small links at the foot of each game's page.
 - `CNAME` and `.nojekyll`: GitHub Pages needs both.

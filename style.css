@@ -154,6 +154,12 @@ figcaption { color: var(--soft); font-size: 1rem; margin-top: .75rem; }
 .scene.shimmer .btn { background: #1b2340; color: var(--accent); border: 1px solid #c8a25a; border-radius: 999px; box-shadow: 0 0 1.4rem rgb(245 230 179 / .35); }
 .prism { display: block; margin-top: -5vw; }
 .prism img { width: 100%; -webkit-mask: linear-gradient(transparent 6%, #000 27%, #000 86%, transparent 99%); mask: linear-gradient(transparent 6%, #000 27%, #000 86%, transparent 99%); }
+/* The close-up fills the page; its own evening sky runs on under the words. */
+.game .close { display: grid; padding-block: 0; background: linear-gradient(#2c2d86, #414698 50%, #4c55a1); color: #fff; }
+.close > * { grid-area: 1 / 1; align-self: center; }
+.close > img { width: 80%; justify-self: end; -webkit-mask: linear-gradient(90deg, transparent, #000 20%); mask: linear-gradient(90deg, transparent, #000 20%); }
+.close .wrap { position: relative; }
+.close .tell { max-width: min(18rem, 27vw); }
 .book { width: min(21rem, 82%); margin-inline: auto; border-radius: 20px; box-shadow: 0 0 5rem rgb(175 195 255 / .4); }
 
 /* The Great Pattern: the pattern laboratory. */
@@ -207,6 +213,10 @@ figcaption { color: var(--soft); font-size: 1rem; margin-top: .75rem; }
   .d-sunset { --x: 82; --y: 8; }
   .scene.shimmer { --veil: linear-gradient(#070a1ae6 10%, #070a1a99 45%, transparent 75%); }
   .prism { margin-top: -6vw; }
+  .close > * { grid-area: auto; }
+  .game .close { background: linear-gradient(#2c2d86, #2c2d86 60%, #4c55a1); }
+  .close > img { width: 100%; order: 2; -webkit-mask: linear-gradient(transparent, #000 14%); mask: linear-gradient(transparent, #000 14%); }
+  .close .tell { max-width: none; padding-block: 2.5rem 1rem; }
   .scene.pattern { --veil: #07090fb3; }
   .scene.pattern .tell { padding-block: 6rem; }
   .scene.bunny { --at: 50% 100%; --veil: linear-gradient(#f1dfb4 34%, #f1dfb4e6 46%, transparent 62%); }
