@@ -70,6 +70,13 @@ main.plain { padding-block: 4rem 6rem; width: min(42rem, 100% - 2.5rem); }
 .plain h1 { font-size: clamp(2.2rem, 7vw, 3.2rem); margin-bottom: 1.25rem; }
 .plain h2 { font-size: 1.6rem; margin: 2.5rem 0 .5rem; }
 .plain p + p { margin-top: 1rem; }
+.plain ul { padding-left: 1.2em; margin-top: .75rem; }
+.plain li + li { margin-top: .4rem; }
+.plain .lead { font-size: 1.4rem; line-height: 1.45; }
+.plain .when { opacity: .8; font-size: 1rem; }
+.plain .promise { border: 1px solid #ffffff2e; background: var(--teal); color: var(--pearl); border-radius: 12px; padding: 1.4rem 1.6rem; margin-block: 1.75rem; font-size: 1.3rem; line-height: 1.5; }
+.helper { display: grid; grid-template-columns: 1fr 9rem; gap: 2rem; align-items: end; }
+@media (max-width: 34rem) { .helper { grid-template-columns: 1fr; } .helper img { width: 7rem; order: -1; } }
 a[href^="mailto:"] { overflow-wrap: anywhere; }
 
 /* What every game's page shares. */
