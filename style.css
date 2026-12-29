@@ -13,3 +13,4 @@ h1 { font-size: 1.75rem; line-height: 1.25; margin: 1rem 0; }
 h2 { font-size: 1.25rem; margin: 2rem 0 .5rem; }
 a { color: var(--link); }
 footer { color: var(--quiet); font-size: .95rem; border-top: 1px solid var(--line); margin-top: 2rem; }
+a[href^="mailto:"] { overflow-wrap: anywhere; }
