@@ -56,9 +56,9 @@ main { flex: 1; width: 100%; }
 .btn { display: inline-block; margin-top: 1.6rem; padding: .8rem 1.7rem; font: 700 1.15rem/1.3 var(--body); text-decoration: none; transition: transform .2s, filter .2s; }
 .btn:hover { transform: translateY(-2px); filter: brightness(1.12); }
 
-.hero { --ground: #0f2a3a; --text: var(--pearl); --body: var(--serif); --at: 62% 60%; --veil: linear-gradient(90deg, #0b2230b3, transparent 58%); min-height: min(100svh, 62vw); }
+.hero { --ground: #0f2a3a; --text: var(--pearl); --body: var(--serif); --at: 62% 60%; --veil: linear-gradient(90deg, #0b2230b3, #0b223080 48%, transparent 66%); min-height: min(100svh, 62vw); }
 .hero .tell { max-width: 38rem; padding-block: 6rem 9vw; }
-.hero h1 { font-family: var(--sans); text-transform: uppercase; line-height: 1.05; }
+.hero h1 { text-shadow: 0 0 .5em #0b2230b3; font-family: var(--sans); text-transform: uppercase; line-height: 1.05; }
 .hero h1 span { display: block; letter-spacing: .2em; white-space: nowrap; }
 .hero .pb { font-size: clamp(1.9rem, 4.9vw, 4.6rem); }
 .hero .pr { font-size: clamp(1.05rem, 2.6vw, 2.4rem); font-weight: 400; margin-top: .45em; }
