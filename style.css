@@ -135,7 +135,8 @@ figcaption { color: var(--soft); font-size: 1rem; margin-top: .75rem; }
 .dark { background: #2a180d; }
 .cast { list-style: none; padding: 0; margin-top: 2.5rem; display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 1.5rem 1.1rem; text-align: center; font-weight: 700; }
 .cast img { margin: 0 auto .5rem; height: calc(var(--h) * .5px); width: auto; max-width: none; }
-.rawrds .plus { padding-left: 1.2rem; }
+.rawrds .plus { padding-left: 1.2rem; margin-bottom: 1.75rem; }
+.keep { white-space: nowrap; }
 .rawrds .plus li { margin-top: .6rem; }
 .rawrds .plus li::marker { color: var(--accent); }
 .phone { width: min(19rem, 80%); margin-inline: auto; }
