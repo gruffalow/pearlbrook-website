@@ -137,6 +137,7 @@ figcaption { color: var(--soft); font-size: 1rem; margin-top: .75rem; }
 .cast img { margin: 0 auto .5rem; height: calc(var(--h) * .5px); width: auto; max-width: none; }
 .rawrds .plus { padding-left: 1.2rem; margin-bottom: 1.75rem; }
 .keep { white-space: nowrap; }
+.note { color: var(--soft); font-size: .95rem; margin-top: 1.25rem; }
 .rawrds .plus li { margin-top: .6rem; }
 .rawrds .plus li::marker { color: var(--accent); }
 .phone { width: min(19rem, 80%); margin-inline: auto; }
@@ -151,9 +152,10 @@ figcaption { color: var(--soft); font-size: 1rem; margin-top: .75rem; }
 .shimmer h2 { font-weight: 400; }
 .shimmer .sub { font-family: var(--display); font-size: clamp(1.1rem, 2.6vw, 1.4rem); color: var(--soft); margin: .4rem 0 1.5rem; }
 .shimmer figure img { border-radius: 6px; }
+.valley { background: linear-gradient(#0a0d1a 9.5%, transparent 38%, transparent 78%, #1b2450 99%), linear-gradient(90deg, #0a0d1a99, transparent 62%), #1b2450 url(pictures/shimmer-valley.jpg) 50% calc(100% + 4.5rem) / cover; background-repeat: no-repeat; }
 .stars { position: relative; }
 .stars > .wrap { position: relative; }
-.stars::before { content: ""; position: absolute; inset: 0; -webkit-mask: radial-gradient(ellipse 34rem 60% at 27% 50%, transparent 80%, #000); mask: radial-gradient(ellipse 34rem 60% at 27% 50%, transparent 80%, #000);
+.stars::before { content: ""; position: absolute; inset: 0 0 28%; -webkit-mask: radial-gradient(ellipse 34rem 60% at 27% 50%, transparent 80%, #000); mask: radial-gradient(ellipse 34rem 60% at 27% 50%, transparent 80%, #000);
   background-image: radial-gradient(circle, #fff1c9 1px, transparent 1.6px), radial-gradient(circle, #afc3ff 1px, transparent 1.5px), radial-gradient(circle, #ffffff 1.2px, transparent 1.9px);
   background-size: 260px 230px, 190px 310px, 410px 370px; background-position: 30px 40px, 120px 90px, 210px 20px; }
 .book { width: min(23rem, 88%); margin-inline: auto; border-radius: 14px; box-shadow: 0 0 5rem rgb(175 195 255 / .35); }
@@ -164,7 +166,7 @@ figcaption { color: var(--soft); font-size: 1rem; margin-top: .75rem; }
 .pattern { --room: #07090f; --text: #f0f5fa; --soft: #9fbfd0; --accent: #73ccf2; --line: #1d3947; --body: var(--sans); --display: var(--sans); }
 .pattern h1 { font-weight: 400; font-size: clamp(2rem, 6.6vw, 4.2rem); letter-spacing: .14em; text-transform: uppercase; }
 .pattern h2 { font-weight: 400; }
-.pattern .hello { text-align: center; }
+.pattern .hello { text-align: center; background: radial-gradient(ellipse 40rem 75% at 50% 55%, #07090fd9 45%, transparent), linear-gradient(transparent 70%, var(--room) 97%), url(pictures/pattern-rings.jpg) 50% 50% / cover; background-repeat: no-repeat; }
 .pattern .hello .lead { max-width: 36rem; margin: 1.5rem auto 0; }
 .pattern .hello .stage { margin-top: 1.25rem; }
 .pattern figure img { border: 1px solid #2b5568; }
@@ -176,7 +178,7 @@ figcaption { color: var(--soft); font-size: 1rem; margin-top: .75rem; }
 .bunny { --room: #3b1d26; --text: #f3e9d2; --soft: #dcc3a8; --accent: #f0b45a; --line: #67404a;
   --body: "Nunito", "Avenir Next", "Segoe UI", system-ui, sans-serif; --display: ui-rounded, "SF Pro Rounded", Fredoka, "Arial Rounded MT Bold", "Trebuchet MS", sans-serif; }
 .bunny h1 { font-weight: 800; font-size: clamp(3rem, 10vw, 5.8rem); color: var(--text); }
-.bunny .top { background: linear-gradient(transparent 72%, var(--room)), linear-gradient(90deg, #3b1218e6 12%, #3b121899 45%, transparent 68%), #8c2a1b url(pictures/bunny-road.jpg) 50% 78% / cover; padding-block: 2.5rem 0; }
+.bunny .top { background: linear-gradient(transparent 72%, var(--room) 97%), linear-gradient(90deg, #3b1218e6 12%, #3b121899 45%, transparent 68%), #8c2a1b url(pictures/bunny-road.jpg) 50% 78% / cover; background-repeat: no-repeat; padding-block: 2.5rem 0; }
 .bunny .top .stage { color: #f8e3c6; margin: .75rem 0 1.25rem; }
 .bunny .top .wrap { align-items: end; }
 .bunny .top .words { align-self: center; padding-block: 3rem 9rem; }
@@ -190,7 +192,8 @@ figcaption { color: var(--soft); font-size: 1rem; margin-top: .75rem; }
   .first { margin-bottom: 3.5rem; }
   .words-first { order: -1; }
   .bar nav { gap: 1.25rem; }
-  .bunny .top { background: linear-gradient(transparent 80%, var(--room)), linear-gradient(#3b1218e6 30%, transparent 62%), #8c2a1b url(pictures/bunny-road.jpg) 50% 100% / auto 100%; }
+  .pattern .hello { background: linear-gradient(transparent 20%, var(--room) 58%), var(--room) url(pictures/pattern-rings.jpg) 50% 0 / auto 62%; background-repeat: no-repeat; }
+  .bunny .top { background: linear-gradient(transparent 80%, var(--room) 98%), linear-gradient(#3b1218e6 30%, transparent 62%), #8c2a1b url(pictures/bunny-road.jpg) 50% 100% / auto 100%; background-repeat: no-repeat; }
   .bunny .top .words { padding-block: 0; }
   .bunny .face img { width: min(19rem, 78%); }
   .facts { grid-template-columns: 1fr; gap: 0; }
