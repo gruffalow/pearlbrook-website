@@ -176,14 +176,11 @@ figcaption { color: var(--soft); font-size: 1rem; margin-top: .75rem; }
 .bunny { --room: #3b1d26; --text: #f3e9d2; --soft: #dcc3a8; --accent: #f0b45a; --line: #67404a;
   --body: "Nunito", "Avenir Next", "Segoe UI", system-ui, sans-serif; --display: ui-rounded, "SF Pro Rounded", Fredoka, "Arial Rounded MT Bold", "Trebuchet MS", sans-serif; }
 .bunny h1 { font-weight: 800; font-size: clamp(3rem, 10vw, 5.8rem); color: var(--text); }
-.bunny .top { background: linear-gradient(#a8431f, #7d2c1d 85%); padding-block: 3rem 0; overflow: hidden; }
+.bunny .top { background: linear-gradient(transparent 72%, var(--room)), linear-gradient(90deg, #3b1218e6 12%, #3b121899 45%, transparent 68%), #8c2a1b url(pictures/bunny-road.jpg) 50% 78% / cover; padding-block: 2.5rem 0; }
 .bunny .top .stage { color: #f8e3c6; margin: .75rem 0 1.25rem; }
 .bunny .top .wrap { align-items: end; }
-.bunny .top .words { align-self: center; padding-bottom: 9rem; }
-.bunny .face img { width: min(31rem, 100%); margin-inline: auto;
-  mask: linear-gradient(90deg, transparent 2%, #000 24%, #000 84%, transparent 98%), linear-gradient(transparent, #000 9%); mask-composite: intersect; }
-.wood { position: relative; margin-top: calc(max(100vw, 60rem) * -.138); }
-.wood svg { width: max(100%, 60rem); max-width: none; margin: 0 0 -2px 50%; transform: translateX(-50%); }
+.bunny .top .words { align-self: center; padding-block: 3rem 9rem; }
+.bunny .face img { width: min(25rem, 88%); margin-inline: auto; mask: url(pictures/bunny-mask.png) 0 0 / 100% 100%; }
 
 @media (max-width: 47rem) {
   .first, .split, .split.wide, .split.wide.flip, .slabs { grid-template-columns: 1fr; }
@@ -193,7 +190,9 @@ figcaption { color: var(--soft); font-size: 1rem; margin-top: .75rem; }
   .first { margin-bottom: 3.5rem; }
   .words-first { order: -1; }
   .bar nav { gap: 1.25rem; }
-  .bunny .top .words { padding-bottom: 0; }
+  .bunny .top { background: linear-gradient(transparent 80%, var(--room)), linear-gradient(#3b1218e6 30%, transparent 62%), #8c2a1b url(pictures/bunny-road.jpg) 50% 100% / auto 100%; }
+  .bunny .top .words { padding-block: 0; }
+  .bunny .face img { width: min(19rem, 78%); }
   .facts { grid-template-columns: 1fr; gap: 0; }
   .facts dd { margin-bottom: .8rem; }
 }
